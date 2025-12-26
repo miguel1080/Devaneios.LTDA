@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="public/css/global.css">
+    <link rel="stylesheet" href="public/css/index.css">
+    
+    <link rel="icon" href="public/assets/LOGO-roxa-Devaneios.svg" type="image/svg+xml">
+    <title>Devaneios LTDA</title>
+    <script src="public/js/login.js"></script>
+
+</head>
+
+<body>
+
+
+    <div id="toast" class="toast">
+        <span id="toast-mensagem">menssagem</span>
+    </div>
+
+
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+    </div>
+
+    
+
+    <main class="tela-login">
+
+    
+
+        <section class="lado-esquerdo">
+    <img src="public/assets/LOGO-roxa-Devaneios.svg" alt="logo Devaneios LTDA">
+        </section> 
+        
+  
+
+        <section class="lado-direito">
+
+            <div class="cart-login">
+                <img src="public/assets/LOGO-Devaneios.svg" alt="logo principal">
+
+                <h2>Login</h2>
+
+                <form onsubmit="event.preventDefault(); login();">
+
+                    <div class="input-user">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Digite seu email:"/>
+                    </div>
+                    
+                    <div class="input-senha">
+                        <label for="password">Senha:</label>
+                        <input type="password" id="password" placeholder="Digite sua senha:"/>
+                    </div>
+
+                    <div class="botao-entrar">
+                        <button type="submit">Entrar</button>
+                    </div>
+
+                    <div class = "cadastro">
+                       <a href="public/html/cadastro.html">Cadastrar-se</a>
+                    </div>
+                        
+                </form> 
+            </div>
+        </section>
+   </main>
+   
+   
+    
+
+</body>
+</html>

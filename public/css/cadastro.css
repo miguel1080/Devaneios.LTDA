@@ -1,0 +1,56 @@
+/* ARQUIVO: public/css/cadastro.css */
+
+/* Ajuste específico para o cartão de cadastro crescer um pouco mais */
+.cart-cadastro-ajuste {
+    /* No seu index.css a altura é fixa, aqui precisamos soltar um pouco */
+    height: auto; 
+    padding: 30px;
+    gap: 10px;
+    /* Garante que não fique colado nas bordas em telas pequenas */
+    max-height: 90vh; 
+    overflow-y: auto; /* Se a tela for muito pequena, cria barra de rolagem dentro do cartão */
+}
+
+/* Esconde a barra de rolagem do cartão para ficar mais bonito */
+.cart-cadastro-ajuste::-webkit-scrollbar {
+    width: 0px;
+    background: transparent;
+}
+
+/* Classe para colocar dois inputs na mesma linha */
+.linha-dupla {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.input-grupo {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Ajuste fino nos inputs para o cadastro não ficar gigante */
+.cart-cadastro-ajuste input {
+    padding: 8px 5px; /* Um pouco menos de padding vertical */
+    font-size: 0.95rem;
+}
+
+.cart-cadastro-ajuste img {
+    max-width: 150px; /* Logo um pouco menor para dar espaço aos campos */
+    margin-bottom: 10px;
+}
+
+.cart-cadastro-ajuste h2 {
+    font-size: 1.5rem; /* Título um pouco menor */
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Responsividade para celular: quebra as linhas duplas */
+@media (max-width: 600px) {
+    .linha-dupla {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
